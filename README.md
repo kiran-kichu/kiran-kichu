@@ -7,7 +7,7 @@
 <a href="mailto:kirangirishkumar543@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-email-dark.svg"><img alt="Email me" src="btn-email-light.svg"></picture></a>
 </p>
 
-RTL-to-GDSII physical design with the open-source flow (OpenROAD, OpenLane, OpenSTA) on Sky130, Nangate45 and ASAP7. I like finding out *why* a number comes out the way it does.
+RTL-to-GDSII physical design with the open-source flow (OpenROAD, OpenLane, OpenSTA) on Sky130, IHP SG13G2, Nangate45 and ASAP7. Latest: a full RISC-V chip with a digital in-memory computing block. I like finding out *why* a number comes out the way it does.
 
 > 🔎 **Open to Werkstudent roles, internships and Master's thesis topics in physical design** · Erlangen, Germany
 
@@ -39,6 +39,7 @@ LLM picks move ─▶ apply to copy ─▶ measure ─▶ hard limits? ─▶ re
 ## 🧱 Projects
 
 <p>
+<a href="https://github.com/kiran-kichu/smacd-imc"><picture><source media="(prefers-color-scheme: dark)" srcset="card-imc-dark.svg"><img alt="RISC-V chip with in-memory computing on IHP SG13G2: 4.4x faster NN" src="card-imc-light.svg" width="49%"></picture></a>
 <a href="https://github.com/kiran-kichu/picorv32-physical-design"><picture><source media="(prefers-color-scheme: dark)" srcset="card-picorv32-dark.svg"><img alt="PicoRV32 RISC-V: 238 MHz on Sky130" src="card-picorv32-light.svg" width="49%"></picture></a>
 <a href="https://github.com/kiran-kichu/systolic-array-ai-accelerator"><picture><source media="(prefers-color-scheme: dark)" srcset="card-systolic-dark.svg"><img alt="8x8 systolic-array MAC: 625 MHz on Nangate45" src="card-systolic-light.svg" width="49%"></picture></a>
 <a href="https://github.com/kiran-kichu/soc-pdn-sky130"><picture><source media="(prefers-color-scheme: dark)" srcset="card-soc-dark.svg"><img alt="Hierarchical SoC and power grid: 11 µV worst IR drop" src="card-soc-light.svg" width="49%"></picture></a>
@@ -79,6 +80,6 @@ A 6.0 µm² per-move cap sat just under Sky130's 6.26 µm² upsize step and sile
 
 ## 🛠️ Tools
 
-`OpenROAD` · `ORFS` · `OpenLane` · `OpenSTA` · `Yosys` · `Magic` · `KLayout` · `Verilog` · `Tcl` · `Python` · `Docker`
+`OpenROAD` · `ORFS` · `OpenLane` · `OpenSTA` · `Yosys` · `Magic` · `KLayout` · `IHP SG13G2` · `Verilog` · `C` · `Tcl` · `Python` · `Docker`
 
-<sub>Currently: making PhyFlow's power agent work on any uploaded design · learning German (A1)</sub>
+<sub>Currently: writing up the in-memory computing chip for SMACD 2027 · studying in-/near-memory computing (FAU seminar) · learning German (A1)</sub>
