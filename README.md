@@ -39,7 +39,7 @@ LLM picks move ─▶ apply to copy ─▶ measure ─▶ hard limits? ─▶ re
 ## 🧱 Projects
 
 <p>
-<a href="https://github.com/kiran-kichu/smacd-imc"><picture><source media="(prefers-color-scheme: dark)" srcset="card-imc-dark.svg"><img alt="RISC-V chip with in-memory computing on IHP SG13G2: 4.4x faster NN" src="card-imc-light.svg" width="49%"></picture></a>
+<a href="https://github.com/kiran-kichu/Parameterised-in-memory-column-ROWS-4-16-32-tested"><picture><source media="(prefers-color-scheme: dark)" srcset="card-imc-dark.svg"><img alt="RISC-V chip with in-memory computing on IHP SG13G2: 4.4x faster NN" src="card-imc-light.svg" width="49%"></picture></a>
 <a href="https://github.com/kiran-kichu/picorv32-physical-design"><picture><source media="(prefers-color-scheme: dark)" srcset="card-picorv32-dark.svg"><img alt="PicoRV32 RISC-V: 238 MHz on Sky130" src="card-picorv32-light.svg" width="49%"></picture></a>
 <a href="https://github.com/kiran-kichu/systolic-array-ai-accelerator"><picture><source media="(prefers-color-scheme: dark)" srcset="card-systolic-dark.svg"><img alt="8x8 systolic-array MAC: 625 MHz on Nangate45" src="card-systolic-light.svg" width="49%"></picture></a>
 <a href="https://github.com/kiran-kichu/soc-pdn-sky130"><picture><source media="(prefers-color-scheme: dark)" srcset="card-soc-dark.svg"><img alt="Hierarchical SoC and power grid: 11 µV worst IR drop" src="card-soc-light.svg" width="49%"></picture></a>
